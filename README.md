@@ -4,6 +4,8 @@ A quiet little journal that speaks Markdown. Write on the left, watch it
 render on the right, and export any entry as a `.md` file whenever you want
 a copy that lives outside the browser.
 
+**Play:** https://shimrana00-ux.github.io/markdown-journal/
+
 ![Markdown Journal demo](demo.svg)
 
 ## What it does
